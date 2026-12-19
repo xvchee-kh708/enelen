@@ -1,0 +1,37 @@
+﻿<!doctype html>
+<html lang="mn" translate="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+    <title>Ð‘ÑÑ†Ñ…Ð°Ð½ Ð­Ð½ÑÐ»ÑÐ½</title>
+    <meta name="google" content="notranslate" />
+    <meta name="theme-color" content="#fff7f9" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" type="image/png" href="./icon-192.png" />
+    <!-- iPhone: Ð½Ò¯Ò¯Ñ€ Ð´ÑÐ»Ð³ÑÑ†ÑÐ½Ð´ Ð½ÑÐ¼ÑÑ…ÑÐ´ Ð°Ð¿Ð¿ ÑˆÐ¸Ð³ Ð½ÑÑÐ³Ð´ÑÐ½Ñ -->
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ð­Ð½ÑÐ»ÑÐ½" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <style id="expo-reset">
+      html, body { height: 100%; background: #fff7f9; }
+      body { overflow: hidden; overscroll-behavior: none; -webkit-tap-highlight-color: transparent; }
+      #root { display: flex; height: 100%; flex: 1; }
+    </style>
+  <meta name="theme-color" content="#fff7f9">
+<link rel="icon" href="/enelen/favicon.ico"/></head>
+  <body>
+    <noscript>Ð­Ð½Ñ Ð°Ð¿Ð¿Ñ‹Ð³ Ð°Ð¶Ð¸Ð»Ð»ÑƒÑƒÐ»Ð°Ñ…Ñ‹Ð½ Ñ‚ÑƒÐ»Ð´ JavaScript Ð°ÑÐ°Ð°Ð½Ð° ÑƒÑƒ.</noscript>
+    <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('./sw.js').catch(function () {});
+        });
+      }
+    </script>
+  <script src="/enelen/_expo/static/js/web/AppEntry-470d24a62756a99333f0ba5fe30f5b27.js" defer></script>
+</body>
+</html>
+
